@@ -147,3 +147,128 @@
 #14 ...
 
 #8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 36.70MB / 55.71MB 43.2s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 39.85MB / 55.71MB 45.3s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 42.99MB / 55.71MB 47.9s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 46.14MB / 55.71MB 49.7s
+#8 ...
+
+#14 [backend 4/5] RUN pip install --no-cache-dir -r requirements.txt && useradd --uid 10001 --create-home appuser
+#14 10.38 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#14 10.41 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#14 12.89 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#14 13.54 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#14 15.55 Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+#14 15.67 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#14 ...
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 49.28MB / 55.71MB 51.8s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 52.43MB / 55.71MB 54.3s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 55.57MB / 55.71MB 56.9s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 55.71MB / 55.71MB 56.9s done
+#8 extracting sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64
+#8 ...
+
+#14 [backend 4/5] RUN pip install --no-cache-dir -r requirements.txt && useradd --uid 10001 --create-home appuser
+#14 26.06 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#14 26.61 Installing collected packages: packaging, markupsafe, itsdangerous, click, blinker, werkzeug, jinja2, gunicorn, Flask
+#14 ...
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 extracting sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 1.0s done
+#8 DONE 58.0s
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 extracting sha256:ca0cd44826f1a451a51bdc346e9748f636418dd64d789627617c304607fcc62f 0.0s done
+#8 extracting sha256:54e3955290fbf79061b065dfcffab3684050664f72e16f4e928bad61affc1148 done
+#8 DONE 58.0s
+
+#15 [frontend 2/5] WORKDIR /app
+#15 DONE 0.2s
+
+#14 [backend 4/5] RUN pip install --no-cache-dir -r requirements.txt && useradd --uid 10001 --create-home appuser
+#14 ...
+
+#16 [frontend 3/5] COPY package*.json ./
+#16 DONE 0.0s
+
+#14 [backend 4/5] RUN pip install --no-cache-dir -r requirements.txt && useradd --uid 10001 --create-home appuser
+#14 27.25 
+#14 27.25 Successfully installed Flask-3.1.2 blinker-1.9.0 click-8.5.1 gunicorn-23.0.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 werkzeug-3.1.9
+#14 27.25 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#14 27.26 
+#14 27.26 [notice] A new release of pip is available: 26.2.2 -> 26.3.1
+#14 27.26 [notice] To update, run: pip install --upgrade pip
+#14 DONE 27.4s
+
+#17 [frontend 4/5] RUN npm ci --omit=dev
+#17 ...
+
+#18 [backend 5/5] COPY --chown=appuser:appuser app.py .
+#18 DONE 0.0s
+
+#19 [backend] exporting to image
+#19 exporting layers
+#19 exporting layers 0.7s done
+#19 exporting manifest sha256:a6c89d5fd29bbbbf00f4278ff26bcfd442cdd059b6396f9fe8d632c8fccf0c2b done
+#19 exporting config sha256:89c44f1b8f30a7922a0aafa3b0a34b8e63e5d11bb63d687f431f9aeb01a129f8 done
+#19 exporting attestation manifest sha256:b72785128655d46c8b109ef1f7ad1653a5caacf300d92b4b481a72347afbde52 done
+#19 exporting manifest list sha256:716fc97e302be61d2735b088336beb3cecce6fc174090e3069a4699f47f83082 done
+#19 naming to docker.io/local/docker-form-backend:1.0.0 done
+#19 unpacking to docker.io/local/docker-form-backend:1.0.0
+#19 unpacking to docker.io/local/docker-form-backend:1.0.0 0.2s done
+#19 DONE 0.9s
+
+#20 [backend] resolving provenance for metadata file
+#20 DONE 0.0s
+
+#17 [frontend 4/5] RUN npm ci --omit=dev
+#17 3.229 
+#17 3.229 added 65 packages, and audited 66 packages in 3s
+#17 3.229 
+#17 3.229 31 packages are looking for funding
+#17 3.229   run `npm fund` for details
+#17 3.230 
+#17 3.230 found 0 vulnerabilities
+#17 3.231 npm notice
+#17 3.231 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#17 3.231 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#17 3.231 npm notice To update run: npm install -g npm@12.2.3
+#17 3.231 npm notice
+#17 DONE 3.3s
+
+#21 [frontend 5/5] COPY --chown=node:node . .
+#21 DONE 0.0s
+
+#22 [frontend] exporting to image
+#22 exporting layers 0.3s done
+#22 exporting manifest sha256:efa7b92ba54da85183539dc8109119fde58e3906b83c87f36fe0ffeaaabbd608 done
+#22 exporting config sha256:cc1230b859a9f4a7f611a84493785577f8685c034a4807101b2a84410ce6526a done
+#22 exporting attestation manifest sha256:5a060bb4e42473257ac9b67f52c960f6758b24d92ec6b2df9a82b420e62cd865 done
+#22 exporting manifest list sha256:958ddc1534627f75769bfe8c3ca17729f8296fffd90aaf34bc5420b33cefb6ae done
+#22 naming to docker.io/local/docker-form-frontend:1.0.0 done
+#22 unpacking to docker.io/local/docker-form-frontend:1.0.0
+#22 unpacking to docker.io/local/docker-form-frontend:1.0.0 0.2s done
+#22 DONE 0.5s
+
+#23 [frontend] resolving provenance for metadata file
+#23 DONE 0.0s
+ Image local/docker-form-backend:1.0.0 Built 
+ Image local/docker-form-frontend:1.0.0 Built 
+ Network docker_veerbhadrasinh_app-network Creating 
+ Network docker_veerbhadrasinh_app-network Created 
+ Container docker_veerbhadrasinh-backend-1 Creating 
+ Container docker_veerbhadrasinh-backend-1 Created 
+ Container docker_veerbhadrasinh-frontend-1 Creating 
+ Container docker_veerbhadrasinh-frontend-1 Created 
+ Container docker_veerbhadrasinh-backend-1 Starting 
+ Container docker_veerbhadrasinh-backend-1 Started 
+ Container docker_veerbhadrasinh-backend-1 Waiting 
+ Container docker_veerbhadrasinh-backend-1 Healthy 
+ Container docker_veerbhadrasinh-frontend-1 Starting 
+ Container docker_veerbhadrasinh-frontend-1 Started 
+ Container docker_veerbhadrasinh-backend-1 Waiting 
+ Container docker_veerbhadrasinh-frontend-1 Waiting 
+ Container docker_veerbhadrasinh-backend-1 Healthy 
+ Container docker_veerbhadrasinh-frontend-1 Healthy 

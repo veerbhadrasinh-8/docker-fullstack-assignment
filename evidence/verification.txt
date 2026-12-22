@@ -1,0 +1,9 @@
++ docker compose ps
+NAME                               IMAGE                              COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+docker_veerbhadrasinh-backend-1    local/docker-form-backend:1.0.0    "gunicorn --bind 0.0…"   backend    32 seconds ago   Up 31 seconds (healthy)   5000/tcp
+docker_veerbhadrasinh-frontend-1   local/docker-form-frontend:1.0.0   "docker-entrypoint.s…"   frontend   32 seconds ago   Up 20 seconds (healthy)   127.0.0.1:3000->3000/tcp
++ curl -s http://localhost:3000/health
+{"status":"ok"}+ curl -s -H 'Content-Type: application/json' -d '{"name":"Veer"}' http://localhost:3000/process
+{"message":"Hello Veer! Data received successfully."}+ curl -s -o /dev/null -w '\nInvalid name HTTP %{http_code}\n' -H 'Content-Type: application/json' -d '{"name":""}' http://localhost:3000/process
+
+Invalid name HTTP 400

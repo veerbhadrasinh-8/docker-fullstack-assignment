@@ -1,0 +1,5 @@
+PASS {'name': 'Veer'} 200 {'message': 'Hello Veer! Data received successfully.'}
+PASS {'name': ''} 400 {'error': 'Name must contain 1 to 80 characters'}
+PASS {'name': 3} 400 {'error': 'Name must contain 1 to 80 characters'}
+PASS [] 400 {'error': 'A JSON object is required'}
+PASS {'name': 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'} 400 {'error': 'Name must contain 1 to 80 characters'}
