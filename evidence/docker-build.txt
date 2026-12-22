@@ -1,0 +1,149 @@
+ Image local/docker-form-backend:1.0.0 Building 
+ Image local/docker-form-frontend:1.0.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.44kB done
+#1 DONE 0.0s
+
+#2 [backend internal] load build definition from Dockerfile
+#2 transferring dockerfile: 354B done
+#2 DONE 0.0s
+
+#3 [frontend internal] load build definition from Dockerfile
+#3 transferring dockerfile: 191B done
+#3 DONE 0.0s
+
+#4 [frontend internal] load metadata for docker.io/library/node:22-alpine
+#4 DONE 5.4s
+
+#5 [backend internal] load metadata for docker.io/library/python:3.13-slim
+#5 ...
+
+#6 [frontend internal] load .dockerignore
+#6 transferring context: 87B done
+#6 DONE 0.0s
+
+#7 [frontend internal] load build context
+#7 transferring context: 32.96kB 0.0s done
+#7 DONE 0.0s
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 resolve docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 0.0s done
+#8 sha256:54e3955290fbf79061b065dfcffab3684050664f72e16f4e928bad61affc1148 0B / 447B 0.2s
+#8 sha256:ca0cd44826f1a451a51bdc346e9748f636418dd64d789627617c304607fcc62f 0B / 1.26MB 0.2s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 0B / 55.71MB 0.2s
+#8 sha256:a41bd753a09b7ed72d1914aefb9f61000832301f2027d58baee9489242c1d0cb 0B / 4.21MB 0.2s
+#8 ...
+
+#5 [backend internal] load metadata for docker.io/library/python:3.13-slim
+#5 DONE 6.0s
+
+#9 [backend internal] load .dockerignore
+#9 transferring context: 87B done
+#9 DONE 0.0s
+
+#10 [backend internal] load build context
+#10 transferring context: 669B done
+#10 DONE 0.0s
+
+#11 [backend 1/5] FROM docker.io/library/python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534
+#11 resolve docker.io/library/python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534 0.0s done
+#11 DONE 0.0s
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 sha256:54e3955290fbf79061b065dfcffab3684050664f72e16f4e928bad61affc1148 447B / 447B 0.5s done
+#8 sha256:a41bd753a09b7ed72d1914aefb9f61000832301f2027d58baee9489242c1d0cb 1.05MB / 4.21MB 2.1s
+#8 sha256:ca0cd44826f1a451a51bdc346e9748f636418dd64d789627617c304607fcc62f 1.05MB / 1.26MB 3.3s
+#8 sha256:a41bd753a09b7ed72d1914aefb9f61000832301f2027d58baee9489242c1d0cb 2.10MB / 4.21MB 3.3s
+#8 sha256:ca0cd44826f1a451a51bdc346e9748f636418dd64d789627617c304607fcc62f 1.26MB / 1.26MB 4.1s done
+#8 sha256:a41bd753a09b7ed72d1914aefb9f61000832301f2027d58baee9489242c1d0cb 3.15MB / 4.21MB 4.5s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 1.05MB / 55.71MB 5.3s
+#8 sha256:a41bd753a09b7ed72d1914aefb9f61000832301f2027d58baee9489242c1d0cb 4.21MB / 4.21MB 5.6s done
+#8 extracting sha256:a41bd753a09b7ed72d1914aefb9f61000832301f2027d58baee9489242c1d0cb
+#8 extracting sha256:a41bd753a09b7ed72d1914aefb9f61000832301f2027d58baee9489242c1d0cb 0.1s done
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 4.19MB / 55.71MB 9.2s
+#8 ...
+
+#11 [backend 1/5] FROM docker.io/library/python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534
+#11 sha256:1b282ffb122b6cbb84546919431911961982d0f3feaee2b20ca3a7eed024d61b 249B / 249B 0.3s done
+#11 sha256:0c2e7a4bd16813f055825a8a283a08a1596dda817f9c7e68e94170710d489aff 5.24MB / 11.86MB 9.8s
+#11 sha256:6a1be8c87e21d2f5fe5a5b6f5da6ca06294f62e02255f1c9c219d81a287e309b 1.23MB / 1.23MB 1.7s done
+#11 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 5.24MB / 30.28MB 5.0s
+#11 ...
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 6.29MB / 55.71MB 14.3s
+#8 ...
+
+#11 [backend 1/5] FROM docker.io/library/python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534
+#11 sha256:0c2e7a4bd16813f055825a8a283a08a1596dda817f9c7e68e94170710d489aff 8.39MB / 11.86MB 17.6s
+#11 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 15.73MB / 30.28MB 12.8s
+#11 ...
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 8.39MB / 55.71MB 19.4s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 11.53MB / 55.71MB 23.7s
+#8 ...
+
+#11 [backend 1/5] FROM docker.io/library/python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534
+#11 sha256:0c2e7a4bd16813f055825a8a283a08a1596dda817f9c7e68e94170710d489aff 11.86MB / 11.86MB 22.5s done
+#11 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 26.21MB / 30.28MB 21.2s
+#11 ...
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 14.68MB / 55.71MB 27.5s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 17.83MB / 55.71MB 30.3s
+#8 ...
+
+#11 [backend 1/5] FROM docker.io/library/python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534
+#11 sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 30.28MB / 30.28MB 24.0s done
+#11 extracting sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 0.8s done
+#11 DONE 29.9s
+
+#11 [backend 1/5] FROM docker.io/library/python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534
+#11 extracting sha256:6a1be8c87e21d2f5fe5a5b6f5da6ca06294f62e02255f1c9c219d81a287e309b 0.1s done
+#11 extracting sha256:0c2e7a4bd16813f055825a8a283a08a1596dda817f9c7e68e94170710d489aff
+#11 extracting sha256:0c2e7a4bd16813f055825a8a283a08a1596dda817f9c7e68e94170710d489aff 0.3s done
+#11 extracting sha256:1b282ffb122b6cbb84546919431911961982d0f3feaee2b20ca3a7eed024d61b done
+#11 DONE 30.3s
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 ...
+
+#12 [backend 2/5] WORKDIR /app
+#12 DONE 0.3s
+
+#13 [backend 3/5] COPY requirements.txt .
+#13 DONE 0.0s
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 20.97MB / 55.71MB 32.6s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 24.12MB / 55.71MB 34.7s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 27.26MB / 55.71MB 36.9s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 30.41MB / 55.71MB 39.3s
+#8 sha256:13e0f9458c5982eb583c437aafb506abd0fe2391d99b14e6843bd2f95af17a64 33.55MB / 55.71MB 41.3s
+#8 ...
+
+#14 [backend 4/5] RUN pip install --no-cache-dir -r requirements.txt && useradd --uid 10001 --create-home appuser
+#14 3.916 Collecting Flask==3.1.2 (from -r requirements.txt (line 1))
+#14 6.252   Downloading flask-3.1.2-py3-none-any.whl.metadata (3.2 kB)
+#14 6.340 Collecting gunicorn==23.0.0 (from -r requirements.txt (line 2))
+#14 6.596   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+#14 6.663 Collecting blinker>=1.9.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#14 6.671   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#14 7.044 Collecting click>=8.1.3 (from Flask==3.1.2->-r requirements.txt (line 1))
+#14 7.058   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#14 7.128 Collecting itsdangerous>=2.2.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#14 7.139   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#14 7.246 Collecting jinja2>=3.1.2 (from Flask==3.1.2->-r requirements.txt (line 1))
+#14 7.260   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#14 8.621 Collecting markupsafe>=2.1.1 (from Flask==3.1.2->-r requirements.txt (line 1))
+#14 8.631   Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#14 9.031 Collecting werkzeug>=3.1.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#14 9.042   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#14 9.098 Collecting packaging (from gunicorn==23.0.0->-r requirements.txt (line 2))
+#14 9.111   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#14 9.136 Downloading flask-3.1.2-py3-none-any.whl (103 kB)
+#14 10.21 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+#14 ...
+
+#8 [frontend 1/5] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
